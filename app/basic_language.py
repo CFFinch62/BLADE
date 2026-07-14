@@ -76,6 +76,10 @@ BACKENDS: Dict[str, BasicBackend] = {
         key="yabasic", label="Yabasic", command="yabasic",
         mode="interpret", run_args=lambda source: [str(source)],
     ),
+    "fragbasic": BasicBackend(
+        key="fragbasic", label="FragBASIC", command="fragbasic",
+        mode="interpret", run_args=lambda source: [str(source)],
+    ),
 }
 
 DEFAULT_BACKEND = "yabasic"

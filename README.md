@@ -19,13 +19,17 @@ A lightweight PyQt6 IDE for BASIC, built on the Base IDE skeleton.
 ## Requirements
 At least one supported BASIC backend on `PATH`:
 - **Yabasic** (default, interpreted) — `sudo apt install yabasic`
+- **FragBASIC** (interpreted) — a standalone, dependency-free educational
+  BASIC interpreter. Install it from `LANGUAGES/BASIC` (`pip install -e .`
+  from that project, or `pip install -e .[dev]` for its test suite too) so
+  the `fragbasic` command is on `PATH`.
 
 ## Interpreter backends
 `app/basic_language.py` supports multiple pluggable backends behind the
-toolbar's "Interpreter:" combo box. Only Yabasic ships today. To add another
-(e.g. **FreeBASIC**, once `fbc` is installed — it isn't packaged in apt and
-needs a manual download from the FreeBASIC releases page), register it in
-the `BACKENDS` dict:
+toolbar's "Interpreter:" combo box. Yabasic and FragBASIC ship today. To add
+another (e.g. **FreeBASIC**, once `fbc` is installed — it isn't packaged in
+apt and needs a manual download from the FreeBASIC releases page), register
+it in the `BACKENDS` dict:
 
 ```python
 "freebasic": BasicBackend(

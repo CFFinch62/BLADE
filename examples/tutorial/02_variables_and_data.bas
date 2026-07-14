@@ -23,9 +23,9 @@ isStudent = 1
 
 PRINT "Creating Variables:"
 PRINT "name$ = " + CHR$(34) + name$ + CHR$(34)
-PRINT "age ="; age
-PRINT "height ="; height
-PRINT "isStudent ="; isStudent
+PRINT "age = ", age
+PRINT "height = ", height
+PRINT "isStudent = ", isStudent
 PRINT
 
 PRINT "Data Types in BASIC:"
@@ -49,9 +49,9 @@ num2 = 5
 result = num1 + num2
 
 PRINT "Math with Variables:"
-PRINT "num1 ="; num1
-PRINT "num2 ="; num2
-PRINT "result = num1 + num2 ="; result
+PRINT "num1 = ", num1
+PRINT "num2 = ", num2
+PRINT "result = num1 + num2 = ", result
 PRINT
 
 REM String operations
@@ -67,13 +67,15 @@ PRINT
 
 PRINT "Try it yourself!"
 PRINT "Enter your name:"
-INPUT "What's your name? "; yourName$
+PRINT "What is your name? "
+INPUT  yourName$
 PRINT "Enter your age:"
-INPUT "How old are you? "; yourAge
+PRINT "How old are you? "
+INPUT  yourAge$
 
 PRINT
 PRINT "Nice to meet you, " + yourName$ + "!"
-PRINT "You are"; yourAge; "years old."
+PRINT "You are ", yourAge$, " years old."
 PRINT
 
 PRINT "Key Concepts from this lesson:"
